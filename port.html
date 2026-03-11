@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            padding: 20px;
+        }
+        .form-container {
+            max-width: 800px;
+            margin: auto;
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        fieldset {
+            border: 1px solid #ccc;
+            margin-bottom: 20px;
+            padding: 15px;
+        }
+        legend {
+            font-weight: bold;
+            padding: 0 10px;
+        }
+        label {
+            display: block;
+            margin-top: 10px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+        }
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 5px;
+        }
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 5px;
+            margin-top: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            background-color: #2c7be5;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #1a5fc4;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <h1>Student Admission Registration Form</h1>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Student Information</legend>
+            <label>Full Name
+                <input type="text" name="full_name" required>
+            </label>
+            <label>Date of Birth
+                <input type="date" name="dob" required>
+            </label>
+            <label>Gender</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="Male"> Male</label>
+                <label><input type="radio" name="gender" value="Female"> Female</label>
+                <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <label>Nationality
+                <input type="text" name="nationality">
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label>Address
+                <textarea name="address" rows="3"></textarea>
+            </label>
+            <label>Phone Number
+                <input type="tel" name="phone" required>
+            </label>
+            <label>Email Address
+                <input type="email" name="email" required>
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Parent / Guardian Information</legend>
+            <label>Parent/Guardian Name
+                <input type="text" name="guardian_name" required>
+            </label>
+            <label>Relationship
+                <input type="text" name="relationship">
+            </label>
+            <label>Contact Number
+                <input type="tel" name="guardian_phone" required>
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+            <label>Applying For (Class / Program)
+                <input type="text" name="program" required>
+            </label>
+            <label>Previous Institution
+                <input type="text" name="previous_school">
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Documents Submitted</legend>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="documents" value="birth_certificate"> Birth Certificate</label>
+                <label><input type="checkbox" name="documents" value="transcripts"> Transcripts</label>
+                <label><input type="checkbox" name="documents" value="transfer_certificate"> Transfer Certificate</label>
+                <label><input type="checkbox" name="documents" value="photos"> Photographs</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Declaration</legend>
+            <label>
+                <input type="checkbox" required> I confirm that the information provided is true and correct.
+            </label>
+        </fieldset>
+
+        <button type="submit">Submit Application</button>
+    </form>
+</div>
+
+</body>
+</html>
